@@ -368,5 +368,22 @@
       "Azul",
       "Verde"
     ]
+  },
+  "2027": {
+    "1": [
+      "Amarela",
+      "Azul",
+      "Cinza",
+      "Laranja",
+      "Marfim",
+      "Marrom",
+      "Rosa",
+      "Verde"
+    ],
+    "2": [
+      "Amarela",
+      "Azul",
+      "Verde"
+    ]
   }
 }

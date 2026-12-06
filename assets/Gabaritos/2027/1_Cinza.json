@@ -1,0 +1,210 @@
+{
+  "Primeira Língua": [
+    {
+      "num": 1,
+      "props": 6,
+      "soma": 13
+    },
+    {
+      "num": 2,
+      "props": 6,
+      "soma": 46
+    },
+    {
+      "num": 3,
+      "props": 6,
+      "soma": 35
+    },
+    {
+      "num": 4,
+      "props": 6,
+      "soma": 29
+    },
+    {
+      "num": 5,
+      "props": 5,
+      "soma": 5
+    },
+    {
+      "num": 6,
+      "props": 6,
+      "soma": 10
+    },
+    {
+      "num": 7,
+      "props": 7,
+      "soma": 53
+    },
+    {
+      "num": 8,
+      "props": 7,
+      "soma": 57
+    },
+    {
+      "num": 9,
+      "props": 6,
+      "soma": 27
+    },
+    {
+      "num": 10,
+      "props": 6,
+      "soma": 17
+    },
+    {
+      "num": 11,
+      "props": 6,
+      "soma": 52
+    },
+    {
+      "num": 12,
+      "props": 7,
+      "soma": 11
+    }
+  ],
+  "Segunda Língua": [
+    {
+      "num": 13,
+      "props": 7,
+      "soma": 59
+    },
+    {
+      "num": 14,
+      "props": 7,
+      "soma": 89
+    },
+    {
+      "num": 15,
+      "props": 7,
+      "soma": 57
+    },
+    {
+      "num": 16,
+      "props": 7,
+      "soma": 51
+    },
+    {
+      "num": 17,
+      "props": 6,
+      "soma": 23
+    },
+    {
+      "num": 18,
+      "props": 7,
+      "soma": 27
+    },
+    {
+      "num": 19,
+      "props": 5,
+      "soma": 29
+    },
+    {
+      "num": 20,
+      "props": 5,
+      "soma": 22
+    }
+  ],
+  "Matemática": [
+    {
+      "num": 21,
+      "props": 5,
+      "soma": 28
+    },
+    {
+      "num": 22,
+      "props": 5,
+      "soma": 21
+    },
+    {
+      "num": 23,
+      "props": 1,
+      "soma": 32
+    },
+    {
+      "num": 24,
+      "props": 5,
+      "soma": 26
+    },
+    {
+      "num": 25,
+      "props": 5,
+      "soma": 22
+    },
+    {
+      "num": 26,
+      "props": 6,
+      "soma": 50
+    },
+    {
+      "num": 27,
+      "props": 4,
+      "soma": 14
+    },
+    {
+      "num": 28,
+      "props": 5,
+      "soma": 28
+    },
+    {
+      "num": 29,
+      "props": 5,
+      "soma": 11
+    },
+    {
+      "num": 30,
+      "props": 5,
+      "soma": 26
+    }
+  ],
+  "Biologia": [
+    {
+      "num": 31,
+      "props": 6,
+      "soma": 30
+    },
+    {
+      "num": 32,
+      "props": 6,
+      "soma": 45
+    },
+    {
+      "num": 33,
+      "props": 7,
+      "soma": 85
+    },
+    {
+      "num": 34,
+      "props": 7,
+      "soma": 47
+    },
+    {
+      "num": 35,
+      "props": 7,
+      "soma": 77
+    },
+    {
+      "num": 36,
+      "props": 6,
+      "soma": 42
+    },
+    {
+      "num": 37,
+      "props": 6,
+      "soma": 58
+    },
+    {
+      "num": 38,
+      "props": 7,
+      "soma": 55
+    },
+    {
+      "num": 39,
+      "props": 6,
+      "soma": 46
+    },
+    {
+      "num": 40,
+      "props": 6,
+      "soma": 51
+    }
+  ]
+}
